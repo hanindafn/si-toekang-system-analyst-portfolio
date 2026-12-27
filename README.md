@@ -47,7 +47,7 @@ Screenshots are cropped from the project report. Dashboard numbers are example a
 
 ## Interactive demo
 
-[Open the interactive demo](demo/index.html)
+[Open the interactive demo](https://hanindafn.github.io/si-toekang-system-analyst-portfolio/demo/)
 
 Explore the admin and reporter workflows using simulated data. Create a report, record a repair follow-up, update its status, and watch the dashboard change. Changes exist only in page memory and reset on reload. See the [demo guide](demo/README.md) for local use and GitHub Pages publishing.
 

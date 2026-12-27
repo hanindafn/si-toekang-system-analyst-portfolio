@@ -1,0 +1,5 @@
+.DS_Store
+.env
+*.docx
+*.pdf
+__pycache__/

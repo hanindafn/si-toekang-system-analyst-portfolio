@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142c36">
+<title>SI TOEKANG | Interactive Demo</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="#dashboard" aria-label="SI TOEKANG dashboard"><img src="logo-si-toekang.png" alt="SI TOEKANG"></a>
+    <div class="top-actions">
+      <details class="account" id="account">
+        <summary aria-label="Menu akun demo"><span id="avatar">AU</span></summary>
+        <div class="account-menu">
+          <strong>Pengaturan demo</strong>
+          <label>Peran<select id="role"><option value="admin">Admin</option><option value="user">Pelapor</option></select></label>
+          <button class="btn ghost" id="reset">Reset demo</button>
+        </div>
+      </details>
+    </div>
+  </header>
+  <aside class="sidebar">
+    <nav id="navigation" aria-label="Navigasi utama"></nav>
+    <div class="side-foot">Demo portofolio</div>
+  </aside>
+  <main>
+    <div class="breadcrumb">Workspace <span>/</span> <b id="crumb">Dashboard</b></div>
+    <section class="content" id="content" aria-live="polite"></section>
+    <section id="modal" class="editor" hidden>
+      <div class="editor-head"><button class="back-link" id="close" type="button">← Kembali</button><h2 id="modal-title"></h2></div>
+      <form id="edit-form"><div id="fields" class="fields"></div><p id="form-error" class="error" role="alert"></p>
+        <div class="modal-actions"><button type="submit" class="btn primary">Simpan</button><button type="button" class="btn ghost" id="cancel">Batal</button></div>
+      </form>
+    </section>
+    <footer>SI TOEKANG · System Analyst Portfolio <span>Demo lokal di browser</span></footer>
+  </main>
+</div>
+<dialog id="confirm">
+  <div class="modal-head"><h2 id="confirm-title">Konfirmasi</h2><button class="close" id="confirm-close" aria-label="Tutup">×</button></div>
+  <p id="confirm-text"></p>
+  <div class="modal-actions"><button class="btn ghost" id="confirm-cancel">Batal</button><button class="btn danger" id="confirm-ok">Lanjutkan</button></div>
+</dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>

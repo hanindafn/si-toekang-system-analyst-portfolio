@@ -84,4 +84,4 @@ The application source and original internship report are outside this portfolio
 
 ## Credits
 
-Project team members listed in the 2025 report are Alfirda Moqta Darmawan, Aqila Shafa Fazira, and Haninda Faisa Nurrofifah, with academic supervision by Fatah Yasin Al Irsyadi. The report was prepared at Universitas Muhammadiyah Surakarta.
+Project team members listed in the 2025 report are AMD, ASF, and Haninda Faisa Nurrofifah, with academic supervision by Fatah Y.. The report was prepared at Universitas Muhammadiyah Surakarta.
